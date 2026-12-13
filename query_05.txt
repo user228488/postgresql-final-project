@@ -1,0 +1,2 @@
+"full_name","email"
+"Постоянный Тест","permanent@test.ru"
